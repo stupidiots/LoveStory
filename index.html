@@ -14,6 +14,7 @@
   a.btn { display: inline-block; background: #e75480; color: #fff; text-decoration: none; font-size: 18px; padding: 14px 36px; border-radius: 999px; font-weight: bold; }
   .warn { color: #ffb7d5; margin-top: 18px; font-size: 14px; }
   .note { color: #b8a0ad; font-size: 13px; margin-top: 10px; line-height: 1.7; }
+  .adslot { width: 320px; height: 50px; margin: 18px auto 0; overflow: hidden; }
 </style>
 </head>
 <body>
@@ -27,9 +28,27 @@
     <li>ရွေးချယ်စရာ လမ်းကြောင်းတွေ၊ အဆုံးသတ် ၂ မျိုး</li>
     <li>ပုံအများကြီးနဲ့ အသံထွက် စကားပြောခန်းတွေ</li>
   </ul>
-  <a class="btn" href="https://github.com/stupidiots/LoveStory/releases/download/v1.1/LoveStory.apk">⬇️ Download APK</a>
+  <a class="btn" id="dlBtn" href="https://github.com/stupidiots/LoveStory/releases/download/v1.1/LoveStory.apk">⬇️ Download APK</a>
   <div class="warn">⚠️ 18+ လူကြီးများအတွက်သာ</div>
   <div class="note">Install လုပ်နည်း: APK ကို ဆွဲပါ → ဖွင့်ပြီး Install လုပ်ပါ → "Allow from this source" တောင်းရင် ဖွင့်ပေးပါ။ ဆော့ဖို့ internet လိုပါတယ်။</div>
+  <div class="adslot">
+    <script type="text/javascript">
+      atOptions = { 'key' : 'c641c83f8143b0f1a72be01e11da1bdb', 'format' : 'iframe', 'height' : 50, 'width' : 320, 'params' : {} };
+    </script>
+    <script type="text/javascript" src="https://biomanos.org/22/c641c83f8143b0f1a72be01e11da1bdb"></script>
+  </div>
 </div>
+<script type="text/javascript">
+  // Underlink: first click on Download also opens the sponsor link in a
+  // new tab; the APK download proceeds in this tab as normal.
+  (function () {
+    var done = false;
+    document.getElementById('dlBtn').addEventListener('click', function () {
+      if (done) return;
+      done = true;
+      window.open('https://asiafilm.org/4/168696a7f884be9bdc4de3a0734b5912', '_blank');
+    });
+  })();
+</script>
 </body>
 </html>
